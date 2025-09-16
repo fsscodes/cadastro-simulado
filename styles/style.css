@@ -1,0 +1,208 @@
+/* * {
+  outline: 1px solid red;
+} */
+:root {
+  --verde-principal: #0d833c;
+  --background-color: #f8fafc;
+  --white: #ffffff;
+  --detalhes-color: #b4b4b4;
+  --primary-text-color: #060606;
+  --secundary-text-color: #555555;
+  --detalhes-secundary-color: #f05143;
+  --detalhes-third-color: #ededed;
+  --font-principal: "Inter", sans-serif;
+  font-size: 62.5%;
+}
+
+body {
+  background-color: var(--background-color);
+  overflow-x: hidden;
+  width: 100vw;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 100%;
+}
+
+/* Sessão superior */
+
+.container_superior {
+  display: flex;
+  flex-direction: column;
+  padding: 2rem;
+  gap: 2rem;
+  font-family: var(--font-principal);
+  position: relative;
+}
+
+.adicionar_btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--verde-principal);
+  padding: 1rem;
+  border: none;
+  border-radius: 1rem;
+  width: 9.4rem;
+  align-self: flex-end;
+}
+
+.adicionar_btn:hover {
+  opacity: 0.8;
+  transition: 0.5s;
+}
+
+.sessao_pesquisa_filtros {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 5.7rem;
+}
+
+.campo_pesquisa {
+  background-image: url("../img/search-icon.svg");
+  background-repeat: no-repeat;
+  background-position: right 10px center;
+  padding: 1rem 35px 1rem 1rem;
+  border: 1px solid var(--detalhes-color);
+  border-radius: 1rem;
+  width: 25.5rem;
+  max-width: 100%;
+  outline: none;
+}
+
+.campo_pesquisa:focus {
+  border-color: var(--verde-principal);
+  color: var(--primary-text-color);
+}
+
+.botoes {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.filtrar_btn,
+.deletar_btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--white);
+  border: 1px solid var(--detalhes-color);
+  padding: 1rem;
+  border-radius: 1rem;
+  cursor: pointer;
+}
+
+/* Checkbox */
+
+.input_checkbox {
+  display: none;
+}
+
+.fake-checkbox {
+  width: 1.8rem;
+  height: 1.8rem;
+  border: 1.5px solid var(--detalhes-color);
+  border-radius: 0.5rem;
+  display: inline-block;
+  position: relative;
+  cursor: pointer;
+}
+
+.fake-checkbox::after {
+  content: "";
+  position: absolute;
+  left: 6px;
+  top: 2px;
+  width: 6px;
+  height: 12px;
+  border: solid var(--white);
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+  opacity: 0;
+}
+
+.input_checkbox:checked + .fake-checkbox {
+  background-color: var(--verde-principal);
+  border-color: var(--verde-principal);
+}
+
+.input_checkbox:checked + .fake-checkbox::after {
+  opacity: 1;
+}
+
+/* Produtos Cadastrados */
+
+.container_produtos {
+  display: flex;
+  flex-direction: column;
+  margin: 2rem;
+  background-color: var(--white);
+  border-radius: 1rem;
+  font-family: var(--font-principal);
+  color: var(--primary-text-color);
+  height: 100vh;
+}
+
+.produto_cadastrado {
+  display: grid;
+  grid-template-areas:
+    "checkbox titulo titulo"
+    "checkbox codigo unidade"
+    "checkbox quantidade quantidade"
+    "linha linha linha";
+  grid-template-columns: auto 1fr 1fr;
+  gap: 1.4rem 3rem;
+  align-items: start;
+  padding: 2rem 2rem 0 0;
+  border-radius: 8px;
+  border: none;
+  background: none;
+}
+
+.produto_cadastrado:hover {
+  background-color: var(--detalhes-third-color);
+}
+
+/* Áreas */
+
+.custom_checkbox {
+  grid-area: checkbox;
+  padding-left: 2rem;
+}
+
+.titulo_produto {
+  grid-area: titulo;
+  margin: 0;
+  font-size: 1.6rem;
+  font-weight: 500;
+}
+
+.codigo_produto {
+  grid-area: codigo;
+  font-size: 1.2rem;
+  color: var(--secundary-text-color);
+}
+
+.quantidade_produto {
+  grid-area: quantidade;
+  font-size: 1.2rem;
+  color: var(--secundary-text-color);
+}
+
+.unidade_produto {
+  grid-area: unidade;
+  font-size: 1.2rem;
+  color: var(--secundary-text-color);
+}
+
+.produto_cadastrado hr {
+  grid-area: linha;
+  border: none;
+  border-top: 1px solid var(--detalhes-color);
+  margin: 0;
+}

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg" sizes="32x32" href="./img/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles/style.css" />
+    <link rel="stylesheet" href="./styles/reset.css" />
+    <link rel="stylesheet" href="./styles/header.css" />
+    <link rel="stylesheet" href="./styles/nav-list.css" />
+    <title>Cadastro de Produtos</title>
+  </head>
+  <body>
+    <header class="header">
+      <nav class="nav_container">
+        <!-- Menu hamburguer (mobile) -->
+        <button class="menu_hamburguer">
+          <img src="./img/menu-hamburguer.svg" alt="menu hamburguer" />
+        </button>
+
+        <!-- Logo -->
+        <div class="logo">
+          <a href="/"
+            ><img src="img/logo-produtos.svg" alt="logo cadastro de produtos"
+          /></a>
+        </div>
+
+        <!-- Lista de itens do menu -->
+        <ul class="nav_list">
+          <li><a href="#" class="item_menu">Cadastros</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Sessão navegação superior -->
+
+      <section class="container_superior">
+        <button class="adicionar_btn">
+          <img src="./img/plus-icon.svg" alt="icone adicionar" />
+        </button>
+        <div class="sessao_pesquisa_filtros">
+          <input
+            type="search"
+            class="campo_pesquisa"
+            id="campo-pesquisa"
+            placeholder="Pesquisar"
+          />
+          <div class="botoes">
+            <button class="filtrar_btn" id="filtrar-btn">
+              <img src="./img/filter-icon.svg" alt="botao de filtrar" />
+            </button>
+            <button class="deletar_btn" id="deletar-btn">
+              <img src="./img/delete-icon.svg" alt="botao de deletar" />
+            </button>
+          </div>
+        </div>
+        <label class="custom_checkbox">
+          <input type="checkbox" class="input_checkbox" id="checkbox-all" />
+          <span class="fake-checkbox"></span>
+        </label>
+      </section>
+
+      <!-- Produtos Cadastrados -->
+
+      <section class="container_produtos">
+        <div class="produto_cadastrado">
+          <label class="custom_checkbox">
+            <input
+              type="checkbox"
+              class="input_checkbox"
+              id="checkbox-produto"
+            />
+            <span class="fake-checkbox"></span>
+          </label>
+          <h3 class="titulo_produto">Produto 1</h3>
+          <span class="codigo_produto">Código: XXXXX</span>
+          <span class="quantidade_produto">Quantidade: 2,00</span>
+          <span class="unidade_produto">Unidade: PC</span>
+          <hr />
+        </div>
+      </section>
+    </main>
+
+    <script src="./js/script.js"></script>
+    <script src="./js/./mobile-navbar.js"></script>
+  </body>
+</html>
