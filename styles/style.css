@@ -1,9 +1,7 @@
-/* * {
-  outline: 1px solid red;
-} */
 :root {
   --verde-principal: #0d833c;
   --background-color: #f8fafc;
+  --background-modal: rgba(6, 6, 6, 0.4);
   --white: #ffffff;
   --detalhes-color: #b4b4b4;
   --primary-text-color: #060606;

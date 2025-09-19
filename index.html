@@ -14,6 +14,7 @@
     <link rel="stylesheet" href="./styles/reset.css" />
     <link rel="stylesheet" href="./styles/header.css" />
     <link rel="stylesheet" href="./styles/nav-list.css" />
+    <link rel="stylesheet" href="./styles/modal-cadastro.css" />
     <title>Cadastro de Produtos</title>
   </head>
   <body>
@@ -42,7 +43,7 @@
       <!-- Sessão navegação superior -->
 
       <section class="container_superior">
-        <button class="adicionar_btn">
+        <button class="adicionar_btn" id="adicionar-btn">
           <img src="./img/plus-icon.svg" alt="icone adicionar" />
         </button>
         <div class="sessao_pesquisa_filtros">
@@ -84,6 +85,83 @@
           <span class="quantidade_produto">Quantidade: 2,00</span>
           <span class="unidade_produto">Unidade: PC</span>
           <hr />
+        </div>
+      </section>
+
+      <!-- Modal Cadastro -->
+
+      <section class="modal" id="modal">
+        <div class="modal_content">
+          <h2 class="titulo_modal">Cadastrar novo produto</h2>
+          <form class="form_modal" id="form_cadastro">
+            <div class="botoes_modal">
+              <button class="cancelar_btn" id="cancelar-btn">Cancelar</button>
+              <button class="salvar_btn" id="salvar-btn" type="submit">
+                Salvar
+              </button>
+            </div>
+            <div class="campos">
+              <span class="descricao_campo"
+                >Nome <span class="detalhe_descricao_campo">*</span></span
+              >
+              <input
+                type="text"
+                class="campo_produto"
+                id="nome-produto"
+                required
+              />
+              <span class="descricao_campo">Código</span>
+              <input type="text" class="campo_produto" id="codigo-produto" />
+              <span class="descricao_campo"
+                >Unidade <span class="detalhe_descricao_campo">*</span></span
+              >
+              <input
+                type="text"
+                class="campo_produto"
+                id="unidade-produto"
+                required
+              />
+              <span class="descricao_campo"
+                >Tipo <span class="detalhe_descricao_campo">*</span></span
+              >
+              <select
+                name="tipo"
+                id="tipo-produto"
+                class="campo_selecao"
+                required
+              >
+                <option value=""></option>
+                <option value="produto">Produto</option>
+                <option value="servico">Serviço</option>
+              </select>
+              <span class="descricao_campo">Condição</span>
+              <select
+                name="condicao"
+                id="condicao-produto"
+                class="campo_selecao"
+              >
+                <option value=""></option>
+                <option value="novo">Novo</option>
+                <option value="usado">Usado</option>
+                <option value="recondicionado">Recondicionado</option>
+              </select>
+              <span class="descricao_campo">Imagem</span>
+              <div class="upload_box">
+                <input
+                  type="file"
+                  id="imagem-produto"
+                  name="imagem"
+                  accept="image/*"
+                />
+                <label for="imagem-produto">
+                  <div class="upload_content">
+                    <img src="./img/upload-icon.svg" alt="ícone de upload" />
+                    <p>Pesquisar Arquivo</p>
+                  </div>
+                </label>
+              </div>
+            </div>
+          </form>
         </div>
       </section>
     </main>
